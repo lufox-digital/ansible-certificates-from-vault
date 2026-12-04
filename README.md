@@ -137,4 +137,4 @@ GNU Affero General Public License v3.0
 
 ## Author Information
 
-[Norman Bestfleisch](https://github.com/Normo) | [Netresearch DTT GmbH](https://www.netresearch.de/)
+[Norman Bestfleisch](https://github.com/Normo) | [Lufox Digital GmbH](https://www.lufox.de/)
