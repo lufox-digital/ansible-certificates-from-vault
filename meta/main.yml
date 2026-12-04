@@ -1,7 +1,7 @@
 ---
 galaxy_info:
   role_name: certificates_from_vault
-  author: Norman Bestfleisch <norman.bestfleisch@netresearch.de>
+  author: Norman Bestfleisch <norman.bestfleisch@lufox.de>
   description: Fetch SSL/TLS certificates from HashiCorp's Vault
   company: Lufox Digital GmbH
   license: AGPL-3.0-only
